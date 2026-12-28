@@ -1,0 +1,15 @@
+#Tuple
+subjects=["mat","sci","tamil","eng","soc"]
+print(subjects[3])
+print(subjects[0:4])
+#set
+a={2,3,4,4,4,4,5}
+print(a)
+a.add(6)
+print(a)
+a.update([10,17])
+print(a)
+a.remove(4)
+print(a)
+a.discard(7)
+print(a)
